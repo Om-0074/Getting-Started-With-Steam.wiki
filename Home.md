@@ -1,12 +1,12 @@
 # A beginner guide on using the Steam platform
 In this topic you will learn how to get started with Steam. Here are the features this guide is going to cover:
 
-1. 
-2.
-3.
-4.
-5.
-6.
+1. [What is Steam?](#What-is-Steam?)
+2. [How to add friends?](#How-to-add-friends?)
+3. [How to search for games?](#How-to-search-for-games?)
+4. [How to add games to wish list?](#How-to-add-games-to-wish-list?)
+5. [How to Purchase a game?](#How-to-Purshase-a-game?)
+6. [How to start a game?](#How-to-start-a-game?)
 
 # What is Steam and what is it used for?
 
@@ -71,7 +71,7 @@ To add a game to your wish list, you need to be logged into your Steam account
 
 # Steps
 
-1. Search for the game you want to add to your wish list (You can use [How to search for games](#how-to-search-for-games-for reference)
+1. Search for the game you want to add to your wish list (You can use [How to search for games?](#How-to-search-for-games?) for referance)
 
 2. Select it to open its profile
 
